@@ -1,0 +1,20 @@
+{
+    "kayna":{
+    "name":"Kaynã",
+    "image":"https://media-gru1-2.cdn.whatsapp.net/v/t61.24694-24/528715853_1158436592835371_8337010520397954923_n.jpg?ccb=11-4&oh=01_Q5Aa3QE0kZq7adfAUwz_c3ng25JXfwgBMjBJwvOAf-a13yoEsQ&oe=694F0F9A&_nc_sid=5e03e0&_nc_cat=111",
+    "correct_image":"https://i.ibb.co/Dg7twGmq/unnamed.jpg",
+    "questions":[
+        {"question":"Quem é mais provável de ir preso?","answer":"anna"},
+        {"question":"Quem é mais provável de chorar em um filme?","answer":"joao"},
+        {"question":"Quem é mais provável de esquecer o aniversário de namoro?","answer":"anna"},
+        {"question":"Quem é mais provável de planejar uma viagem surpresa?","answer":"joao"},
+        {"question":"Quem é mais provável de cozinhar uma refeição especial?","answer":"joao"},
+        {"question":"Quem é mais provável de fazer uma serenata?","answer":"joao"},
+        {"question":"Quem é mais provável de organizar um piquenique romântico?","answer":"joao"},
+        {"question":"Quem é mais provável de escrever uma carta de amor?","answer":"anna"},
+        {"question":"Quem é mais provável de esquecer onde colocou as chaves?","answer":"joao"},
+        {"question":"Quem é mais provável de cantar no chuveiro?","answer":"joao"}     
+
+    ]
+    }
+}
